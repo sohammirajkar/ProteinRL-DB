@@ -1,0 +1,11 @@
+numpy
+h5py
+rdkit-pypi
+# colabfold-batch  # Install via conda: conda install -c conda-forge -c bioconda colabfold
+biopython
+tqdm
+pandas
+jsonschema
+torch
+transformers
+scikit-learn

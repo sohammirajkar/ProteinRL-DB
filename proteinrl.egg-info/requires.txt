@@ -1,0 +1,10 @@
+numpy
+h5py
+rdkit-pypi
+biopython
+tqdm
+pandas
+jsonschema
+torch
+transformers
+scikit-learn

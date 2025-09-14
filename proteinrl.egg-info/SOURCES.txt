@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+setup.cfg
+proteinrl/__init__.py
+proteinrl/alphafold_client.py
+proteinrl/cli.py
+proteinrl/dataset.py
+proteinrl/rollout.py
+proteinrl/schema.py
+proteinrl/utils.py
+proteinrl.egg-info/PKG-INFO
+proteinrl.egg-info/SOURCES.txt
+proteinrl.egg-info/dependency_links.txt
+proteinrl.egg-info/requires.txt
+proteinrl.egg-info/top_level.txt

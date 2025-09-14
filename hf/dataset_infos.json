@@ -1,0 +1,5 @@
+{
+  "name": "proteinrl/small-demo",
+  "description": "Tiny demo dataset for ProteinRL-DB",
+  "schema": "jsonl"
+}

@@ -1,0 +1,12 @@
+Subject: Collaboration inquiry — ProteinRL-DB (AlphaFold + RL datasets)
+
+Hi [Name],
+
+I'm building ProteinRL-DB, an open dataset and toolkit for reinforcement learning in protein design that uses AlphaFold as a structural oracle.
+
+We aim to release mutation trajectories (sequence -> AlphaFold structure -> metrics) and a reference dataset/API for offline RL, imitation learning, and SFM fine-tuning.
+
+I'd love to explore collaboration opportunities with DeepMind/EMBL-EBI: access to compute, joint benchmark design, or co-authored release. Happy to share code, small demo datasets, and a one-pager.
+
+Best,
+[Your name]

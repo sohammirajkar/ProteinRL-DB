@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: proteinrl
+Version: 0.0.1
+Summary: End-to-end scaffold for Reinforcement Learning in protein design
+Author: ProteinRL-DB Team
+Requires-Python: >=3.8
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: h5py
+Requires-Dist: rdkit-pypi
+Requires-Dist: biopython
+Requires-Dist: tqdm
+Requires-Dist: pandas
+Requires-Dist: jsonschema
+Requires-Dist: torch
+Requires-Dist: transformers
+Requires-Dist: scikit-learn
+Dynamic: license-file
